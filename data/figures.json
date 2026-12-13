@@ -1,0 +1,122 @@
+[
+  {
+    "order": 1,
+    "figure_label": "Fig. 3",
+    "title": "欧洲人口迁移流向地图与时间变化",
+    "doi": "10.1038/s41586-026-10611-7",
+    "source_url": "https://lizhicdn.search.qq.com/cdn/ybimages/8000/8000_5039965857104925683/cf088c0babfd76ef2cc0be9cdab63b93_thumbnail.png?a=0",
+    "local_file": "fig-01.png",
+    "topic": "人口迁移",
+    "bytes": 202511,
+    "content_type": "image/png",
+    "status": "ok"
+  },
+  {
+    "order": 2,
+    "figure_label": "Fig. 3",
+    "title": "全球港口跨洋联系与运输枢纽",
+    "doi": "10.1016/j.jtrangeo.2025.104415",
+    "source_url": "https://lizhicdn.search.qq.com/cdn/ybimages/8000/8000_5039965857104925683/73af12b03bbe38b56c3350638d7f8dfe.jpg?a=0",
+    "local_file": "fig-02.jpg",
+    "topic": "交通网络",
+    "bytes": 153877,
+    "content_type": "image/jpeg",
+    "status": "ok"
+  },
+  {
+    "order": 3,
+    "figure_label": "Fig. 4",
+    "title": "长三角城市子网络与跨群联系",
+    "doi": "10.1016/j.habitatint.2025.103680",
+    "source_url": "https://lizhicdn.search.qq.com/cdn/ybimages/8000/8000_5039965857104925683/f00efc0138e9bc8ccc2eb04da7b8ffa4.jpg?a=0",
+    "local_file": "fig-03.jpg",
+    "topic": "城市网络",
+    "bytes": 183896,
+    "content_type": "image/jpeg",
+    "status": "ok"
+  },
+  {
+    "order": 4,
+    "figure_label": "Fig. 4",
+    "title": "城际出行假日与工作日流动差异",
+    "doi": "10.1016/j.apgeog.2025.103533",
+    "source_url": "https://lizhicdn.search.qq.com/cdn/ybimages/8000/8000_5039965857104925683/f42bb6e45f9c9d2dcf3ca6ca5ea0d660.jpg?a=0",
+    "local_file": "fig-04.jpg",
+    "topic": "出行流动",
+    "bytes": 215912,
+    "content_type": "image/jpeg",
+    "status": "ok"
+  },
+  {
+    "order": 5,
+    "figure_label": "Fig. 4",
+    "title": "西藏旅游主要游线与十年网络变化",
+    "doi": "10.1016/j.tourman.2025.105139",
+    "source_url": "https://lizhicdn.search.qq.com/cdn/ybimages/8000/8000_5039965857104925683/61e40df180d0977aecf26f9e13c6d442.jpg?a=0",
+    "local_file": "fig-05.jpg",
+    "topic": "旅游网络",
+    "bytes": 240176,
+    "content_type": "image/jpeg",
+    "status": "ok"
+  },
+  {
+    "order": 6,
+    "figure_label": "Fig. 1",
+    "title": "船舶航程路线、时间与载货状态",
+    "doi": "10.1038/s41467-026-70013-1",
+    "source_url": "https://lizhicdn.search.qq.com/cdn/ybimages/8000/8000_5039965857104925683/3688e7f9b11c737daac430b065fbb1cf.png?a=0",
+    "local_file": "fig-06.png",
+    "topic": "航运物流",
+    "bytes": 258028,
+    "content_type": "image/png",
+    "status": "ok"
+  },
+  {
+    "order": 7,
+    "figure_label": "Fig. 4",
+    "title": "航空公司联程合作环形网络",
+    "doi": "10.1038/s41467-025-63489-w",
+    "source_url": "https://lizhicdn.search.qq.com/cdn/ybimages/8000/8000_5039965857104925683/22a0afd8863a4dc9e0452d3d90441aaa.png?a=0",
+    "local_file": "fig-07.png",
+    "topic": "航空网络",
+    "bytes": 152446,
+    "content_type": "image/png",
+    "status": "ok"
+  },
+  {
+    "order": 8,
+    "figure_label": "Fig. 2",
+    "title": "国际科研合作核心国家与联系变化",
+    "doi": "10.1016/j.techsoc.2025.102954",
+    "source_url": "https://lizhicdn.search.qq.com/cdn/ybimages/8000/8000_5039965857104925683/911682cab166006de4c3d238a39d29a2.jpg?a=0",
+    "local_file": "fig-08.jpg",
+    "topic": "科研合作",
+    "bytes": 298365,
+    "content_type": "image/jpeg",
+    "status": "ok"
+  },
+  {
+    "order": 9,
+    "figure_label": "Fig. 5",
+    "title": "跨区虚拟水贸易流向四期对照",
+    "doi": "10.1038/s41893-025-01661-2",
+    "source_url": "https://lizhicdn.search.qq.com/cdn/ybimages/8000/8000_5039965857104925683/e5756d1ed4f8dd06edee05109169d156_thumbnail.png?a=0",
+    "local_file": "fig-09.png",
+    "topic": "资源贸易",
+    "bytes": 245196,
+    "content_type": "image/png",
+    "status": "ok"
+  },
+  {
+    "order": 10,
+    "figure_label": "Fig. 1",
+    "title": "供应链碳足迹从生产到消费的联系",
+    "doi": "10.1038/s43247-025-02144-0",
+    "source_url": "https://lizhicdn.search.qq.com/cdn/ybimages/8000/8000_5039965857104925683/a8c11dbfa51856ab4cdc388a5a6b5d23_thumbnail.png?a=0",
+    "local_file": "fig-10.png",
+    "topic": "碳足迹",
+    "bytes": 441468,
+    "content_type": "image/png",
+    "status": "ok"
+  }
+]

@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>学术论文图片收集站</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <div>
+      <p class="eyebrow">论文图表归档 · DOI 溯源 · 本地离线浏览</p>
+      <h1>学术论文图片收集站</h1>
+      <p class="subtitle">按推文展示顺序收录 10 张论文图；每张卡片同时标注推文顺序号、论文原文 Fig. 编号、研究主题和 DOI 链接。</p>
+    </div>
+    <div class="hero-stats" aria-label="收录统计">
+      <div class="stat-card">
+        <strong id="stat-count">0</strong>
+        <span>已收录图片</span>
+      </div>
+      <div class="stat-card">
+        <strong id="stat-topics">0</strong>
+        <span>研究主题</span>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="toolbar panel" aria-label="图片筛选工具栏">
+      <input id="search-input" type="search" placeholder="搜索标题、主题、DOI 或 Fig. 编号" aria-label="搜索图片">
+      <div class="topic-filters" id="topic-filters" role="group" aria-label="按主题筛选"></div>
+    </section>
+
+    <section class="figure-grid" id="figure-grid" aria-label="图片卡片列表"></section>
+
+    <section class="empty-state" id="empty-state" hidden>
+      <p>没有匹配当前筛选条件的图片。</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>说明：“第 N 张”是推文从上到下的展示顺序；“Fig. X”是论文原文中的正式图号。图片仅用于个人研究归档，论文版权与图片版权归原出版方及作者所有；点击 DOI 可跳转到论文页面核对原图与上下文。</p>
+  </footer>
+
+  <script src="data/figures-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
